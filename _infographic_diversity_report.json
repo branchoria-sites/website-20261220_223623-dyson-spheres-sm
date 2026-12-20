@@ -1,0 +1,100 @@
+{
+  "generated_at_utc": "2026-12-20T22:34:20.526416Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 3,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "Dyson_spheres_and_stellar_megastru_edd496_index",
+      "title": "Dyson spheres and stellar megastructures: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Dyson_spheres_and_stellar_megastru_edd496",
+      "title": "Could a Star Really Be Wrapped in Machinery?",
+      "infographic_count": 3,
+      "templates": [
+        "cards_grid",
+        "comparison_columns",
+        "grid_stats"
+      ],
+      "roles": [
+        "summary",
+        "comparison",
+        "data"
+      ],
+      "titles": [
+        "Kardashev Scale Energy Classifications",
+        "Dyson Swarm vs. Solid Shell",
+        "Dyson Structure Engineering Metrics"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8",
+      "title": "How Would We Spot a Dyson Swarm Around a Star?",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "fact_box_sidebar",
+        "pyramid_levels"
+      ],
+      "roles": [
+        "chronology",
+        "summary",
+        "taxonomy"
+      ],
+      "titles": [
+        "Project Hephaistos Survey Pipeline",
+        "Dyson Swarm vs. Natural Phenomena",
+        "Criteria for Convincing Technosignatures"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_engineering_0283e2",
+      "title": "Could Engineers Really Build a Dyson Swarm?",
+      "infographic_count": 3,
+      "templates": [
+        "myth_facts",
+        "list_vertical",
+        "structure_anatomy"
+      ],
+      "roles": [
+        "myth_busting",
+        "summary",
+        "taxonomy"
+      ],
+      "titles": [
+        "Dyson Swarm vs. Solid Shell Physics",
+        "Mercury Mass Feedstock Scaling",
+        "Dyson Swarm Engineering Constraints"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.25,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

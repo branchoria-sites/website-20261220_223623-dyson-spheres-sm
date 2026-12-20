@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "links_scanned": 31,
+  "unreadable_destination_total": 9,
+  "links": [
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496.md",
+      "anchor": "https://en.wikipedia.org/wiki/Dyson\\_sphere",
+      "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496.md",
+      "anchor": "https://www.hilarispublisher.com/articles/104089/astroengineering-the-potential-of-dyson-spheres-and-other-megastructures-for-energy-harvesting",
+      "target": "https://www.hilarispublisher.com/articles/104089/astroengineering-the-potential-of-dyson-spheres-and-other-megastructures-for-energy-harvesting",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496.md",
+      "anchor": "https://hejc.environment.harvard.edu/resource/jharrold2023hejc-dysonspheresandothermegastructurespdf",
+      "target": "https://hejc.environment.harvard.edu/resource/jharrold2023hejc-dysonspheresandothermegastructurespdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496.md",
+      "anchor": "https://interestingengineering.com/space/how-realistic-are-dyson-spheres",
+      "target": "https://interestingengineering.com/space/how-realistic-are-dyson-spheres",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496.md",
+      "anchor": "https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm",
+      "target": "https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496.md",
+      "anchor": "https://www.sciencefocus.com/space/dyson-spheres",
+      "target": "https://www.sciencefocus.com/space/dyson-spheres",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496.md",
+      "anchor": "https://spaceodysseyhub.com/articles/dyson-spheres-megastructures",
+      "target": "https://spaceodysseyhub.com/articles/dyson-spheres-megastructures",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496.md",
+      "anchor": "https://www.sciencedaily.com/releases/2026/07/260710003524.htm",
+      "target": "https://www.sciencedaily.com/releases/2026/07/260710003524.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496.md",
+      "anchor": "https://en.wikipedia.org/wiki/Stellar\\_engine",
+      "target": "https://en.wikipedia.org/wiki/Stellar_engine",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496.md",
+      "anchor": "https://en.wikipedia.org/wiki/Megastructure",
+      "target": "https://en.wikipedia.org/wiki/Megastructure",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496.md",
+      "anchor": "https://en.wikipedia.org/wiki/Kardashev\\_scale",
+      "target": "https://en.wikipedia.org/wiki/Kardashev_scale",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8.md",
+      "anchor": "https://arxiv.org/abs/2607.25701",
+      "target": "https://arxiv.org/abs/2607.25701",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8.md",
+      "anchor": "https://academic.oup.com/mnras/article/531/1/695/7665761",
+      "target": "https://academic.oup.com/mnras/article/531/1/695/7665761",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8.md",
+      "anchor": "https://phys.org/news/2026-12-dyson-sphere-candidates-unexplained-infrared.html",
+      "target": "https://phys.org/news/2026-12-dyson-sphere-candidates-unexplained-infrared.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8.md",
+      "anchor": "https://astrobiology.com/2026/07/29/project-hephaistos-iii-characterizing-anomalous-infrared-sources-identified-as-dyson-sphere-candidates/",
+      "target": "https://astrobiology.com/2026/07/29/project-hephaistos-iii-characterizing-anomalous-infrared-sources-identified-as-dyson-sphere-candidates/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8.md",
+      "anchor": "https://orbitcodex.com/knowledge-base/dyson-sphere-detectability",
+      "target": "https://orbitcodex.com/knowledge-base/dyson-sphere-detectability",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8.md",
+      "anchor": "https://arxiv.org/html/2512.07924v1",
+      "target": "https://arxiv.org/html/2512.07924v1",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8.md",
+      "anchor": "https://www.sciencedirect.com/science/article/pii/S0957417426001466",
+      "target": "https://www.sciencedirect.com/science/article/pii/S0957417426001466",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8.md",
+      "anchor": "https://astrobiology.com/2025/12/11/microlensing-signatures-of-dyson-sphere-like-structures-around-primordial-black-holes-as-technosignatures-of-extraterrestrial-advanced-civilizations/",
+      "target": "https://astrobiology.com/2025/12/11/microlensing-signatures-of-dyson-sphere-like-structures-around-primordial-black-holes-as-technosignatures-of-extraterrestrial-advanced-civilizations/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8.md",
+      "anchor": "https://en.wikipedia.org/wiki/Search\\_for\\_extraterrestrial\\_intelligence",
+      "target": "https://en.wikipedia.org/wiki/Search_for_extraterrestrial_intelligence",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8.md",
+      "anchor": "https://doi.org/10.3847/2041-8205/825/1/l5",
+      "target": "https://doi.org/10.3847/2041-8205/825/1/l5",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8.md",
+      "anchor": "http://arxiv.org/abs/2409.11447",
+      "target": "http://arxiv.org/abs/2409.11447",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8.md",
+      "anchor": "https://doi.org/10.3847/1538-4357/ae29b6",
+      "target": "https://doi.org/10.3847/1538-4357/ae29b6",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_engineering_0283e2.md",
+      "anchor": "https://iopscience.iop.org/article/10.1088/1402-4896/ac9e78",
+      "target": "https://iopscience.iop.org/article/10.1088/1402-4896/ac9e78",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_engineering_0283e2.md",
+      "anchor": "https://www.researchgate.net/publication/365044731\\_Review\\_and\\_viability\\_of\\_a\\_Dyson\\_swarm\\_as\\_a\\_form\\_of\\_Dyson\\_sphere",
+      "target": "https://www.researchgate.net/publication/365044731_Review_and_viability_of_a_Dyson_swarm_as_a_form_of_Dyson_sphere",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_engineering_0283e2.md",
+      "anchor": "https://zenodo.org/records/18027639",
+      "target": "https://zenodo.org/records/18027639",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_engineering_0283e2.md",
+      "anchor": "https://scihub101.com/what-if/what-if-we-built-a-dyson-sphere-around-the-sun",
+      "target": "https://scihub101.com/what-if/what-if-we-built-a-dyson-sphere-around-the-sun",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_engineering_0283e2.md",
+      "anchor": "https://en.wikipedia.org/wiki/Space-based\\_solar\\_power",
+      "target": "https://en.wikipedia.org/wiki/Space-based_solar_power",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_engineering_0283e2.md",
+      "anchor": "https://en.wikipedia.org/wiki/Entropy",
+      "target": "https://en.wikipedia.org/wiki/Entropy",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_engineering_0283e2.md",
+      "anchor": "https://omegacentauri.me/tools/dyson-swarm.html",
+      "target": "https://omegacentauri.me/tools/dyson-swarm.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_engineering_0283e2.md",
+      "anchor": "https://www.dyson-lab.com/simulations/v2/index.html",
+      "target": "https://www.dyson-lab.com/simulations/v2/index.html",
+      "generic": false,
+      "probable_mismatch": false
+    }
+  ],
+  "generic_anchor_total": 0,
+  "probable_mismatch_total": 0,
+  "overoptimized_anchors": {},
+  "overoptimized_anchor_total": 0,
+  "rule": {
+    "generic_vocabulary": [
+      "click here",
+      "details",
+      "here",
+      "learn more",
+      "more info",
+      "read more",
+      "see more",
+      "this article",
+      "this page"
+    ],
+    "max_distinct_destinations_per_anchor": 1
+  },
+  "grants_authority": false,
+  "site_id": "l5-20261220-s3-dyson-spheres",
+  "pages_read": 4,
+  "status": "measured"
+}

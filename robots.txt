@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://branchoria-sites.github.io/website-20261220_223623-dyson-spheres-sm/sitemap.xml

@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "l5-20261220-s3-dyson-spheres",
+    "identity_source": "legacy_job_id",
+    "network": "unassigned",
+    "title": "Dyson Engineering",
+    "canonical_url": "",
+    "description": "Practical guides on Dyson Engineering, organized for fast browsing and comparison.",
+    "primary_focus_id": "science",
+    "focus_ids": [
+      "science",
+      "technology"
+    ],
+    "primary_topic_ids": [],
+    "primary_subject_ids": []
+  },
+  "release_id": "release-b8f5279c80bcad77972e",
+  "previous_release_id": "release-b8f5279c80bcad77972e",
+  "generated_at": "2026-12-20T22:34:06Z",
+  "entity_entrypoints": [],
+  "pages": [
+    {
+      "id": "l5-20261220-s3-dyson-spheres:page:0a883bfc2b21a8d414b97cd1",
+      "logical_id": "dyson-spheres-and-stellar-megastru-edd496",
+      "identity_source": "article_manifest",
+      "canonical_url": "/dyson-spheres-and-stellar-megastructures/",
+      "title": "Could a Star Really Be Wrapped in Machinery?",
+      "summary": "A Dyson sphere is, in its scientifically useful form, not a solid shell around a star but a swarm of collectors able to capture a substantial fraction of that star’s energy output.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "dyson-spheres-and-stellar-megastructures"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:75fcee741da4fe8cfd79940086d5161a978fc31e4bb19ba3c0ba502d13711cd7",
+      "reconciliation_fingerprint": "sha256:2e5f7f13d1390b3c49b8b8901576390358415dc1cf0115f0c5963cbd2a44fcfb",
+      "updated_at": "2026-12-20T21:28:14Z"
+    },
+    {
+      "id": "l5-20261220-s3-dyson-spheres:page:2c829f22d5bdc9fdc6382557",
+      "logical_id": "dyson-spheres-and-stellar-megastru-edd496-dyson-swarm-detection-836fa8",
+      "identity_source": "article_manifest",
+      "canonical_url": "/searching-for-swarms/",
+      "title": "Searching for Swarms",
+      "summary": "A Dyson swarm should betray itself as unexplained infrared heat, yet dust discs, debris and instrument quirks can mimic the same signal.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l5-20261220-s3-dyson-spheres:page:0a883bfc2b21a8d414b97cd1"
+      },
+      "tags": [
+        "dyson-spheres-and-stellar-megastructures",
+        "searching-for-swarms"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:773f11fc0eba1205a8d2e05da73d3775d1c712e47d0798af20ec3cc021e38a30",
+      "reconciliation_fingerprint": "sha256:bafb5a9892d3332713238835c98ca896e905fa76008c5c947e119ffc1bd6175e",
+      "updated_at": "2026-12-20T21:28:18Z"
+    },
+    {
+      "id": "l5-20261220-s3-dyson-spheres:page:b91fc99312bd0d28c39ad49f",
+      "logical_id": "dyson-spheres-and-stellar-megastru-edd496-dyson-swarm-engineering-0283e2",
+      "identity_source": "article_manifest",
+      "canonical_url": "/building-a-swarm/",
+      "title": "Building a Swarm",
+      "summary": "Capturing a star's light demands enormous radiators and planet-sized material budgets, which is why engineers favour swarms over solid shells.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l5-20261220-s3-dyson-spheres:page:0a883bfc2b21a8d414b97cd1"
+      },
+      "tags": [
+        "dyson-spheres-and-stellar-megastructures",
+        "building-a-swarm"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:a5f14ab8be09af65c922c5f6fecd1f9d598948e932d321cec9470757624f1e09",
+      "reconciliation_fingerprint": "sha256:724913408144cb2d8324115e2d2eec142ff3e03f79ca061cf6a8063236259143",
+      "updated_at": "2026-12-20T21:28:23Z"
+    },
+    {
+      "id": "l5-20261220-s3-dyson-spheres:page:8daedc8862723ffb5ad6b42d",
+      "logical_id": "dyson-spheres-and-stellar-megastru-edd496:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "/dyson-spheres-and-stellar-megastructures/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of Dyson spheres and stellar megastructures, covering Searching for Swarms and Building a Swarm.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l5-20261220-s3-dyson-spheres:page:0a883bfc2b21a8d414b97cd1"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:a8a46f0f1b6ed16dd77e9fedab18c4a92c8e926ccf8f731d0f3424978d404825",
+      "reconciliation_fingerprint": "sha256:e772254a40c956e86223ffc3b581c9585ab25eb4bc7e64eaeb3e75c8fe964003",
+      "updated_at": "2026-12-20"
+    }
+  ]
+}

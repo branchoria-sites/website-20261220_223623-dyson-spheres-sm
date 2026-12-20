@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-12-20T22:34:22",
+  "passed": true,
+  "baseline": {
+    "article_pages": 4,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "Dyson_spheres_and_stellar_megastru_edd496": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_engineering_0283e2": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Dyson_spheres_and_stellar_megastru_edd496_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "current": {
+    "article_pages": 4,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "Dyson_spheres_and_stellar_megastru_edd496": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_engineering_0283e2": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Dyson_spheres_and_stellar_megastru_edd496_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "shared_pages_compared": 4,
+  "regressions": []
+}

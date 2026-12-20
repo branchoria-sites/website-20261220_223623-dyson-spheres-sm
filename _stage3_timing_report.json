@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "page_count": 3,
+  "total_page_seconds": 40.1331,
+  "average_page_seconds": 13.3777,
+  "phase_totals_seconds": {
+    "media_svg": 32.7241,
+    "monetization": 6.4041,
+    "content_assembly": 0.4186,
+    "quality_write": 0.2924,
+    "preparation": 0.0997,
+    "content_cleanup_final": 0.0932,
+    "internal_links": 0.0913,
+    "youtube": 0.0081,
+    "content_cleanup_initial": 0.0017
+  },
+  "slowest_pages": [
+    {
+      "base_name": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.6446,
+      "phases": {
+        "preparation": 0.0341,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0307,
+        "content_cleanup_final": 0.0296,
+        "media_svg": 10.4841,
+        "youtube": 0.0025,
+        "content_assembly": 0.137,
+        "monetization": 2.847,
+        "quality_write": 0.0791
+      }
+    },
+    {
+      "base_name": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_engineering_0283e2",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.4408,
+      "phases": {
+        "preparation": 0.0346,
+        "content_cleanup_initial": 0.0007,
+        "internal_links": 0.0289,
+        "content_cleanup_final": 0.0293,
+        "media_svg": 11.4933,
+        "youtube": 0.0026,
+        "content_assembly": 0.1199,
+        "monetization": 1.6399,
+        "quality_write": 0.0917
+      }
+    },
+    {
+      "base_name": "Dyson_spheres_and_stellar_megastru_edd496",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 13.0477,
+      "phases": {
+        "preparation": 0.031,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0317,
+        "content_cleanup_final": 0.0343,
+        "media_svg": 10.7467,
+        "youtube": 0.003,
+        "content_assembly": 0.1617,
+        "monetization": 1.9172,
+        "quality_write": 0.1216
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "Dyson_spheres_and_stellar_megastru_edd496",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 13.0477,
+      "phases": {
+        "preparation": 0.031,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0317,
+        "content_cleanup_final": 0.0343,
+        "media_svg": 10.7467,
+        "youtube": 0.003,
+        "content_assembly": 0.1617,
+        "monetization": 1.9172,
+        "quality_write": 0.1216
+      }
+    },
+    {
+      "base_name": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.6446,
+      "phases": {
+        "preparation": 0.0341,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0307,
+        "content_cleanup_final": 0.0296,
+        "media_svg": 10.4841,
+        "youtube": 0.0025,
+        "content_assembly": 0.137,
+        "monetization": 2.847,
+        "quality_write": 0.0791
+      }
+    },
+    {
+      "base_name": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_engineering_0283e2",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.4408,
+      "phases": {
+        "preparation": 0.0346,
+        "content_cleanup_initial": 0.0007,
+        "internal_links": 0.0289,
+        "content_cleanup_final": 0.0293,
+        "media_svg": 11.4933,
+        "youtube": 0.0026,
+        "content_assembly": 0.1199,
+        "monetization": 1.6399,
+        "quality_write": 0.0917
+      }
+    }
+  ],
+  "timed_pages": 3,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": true,
+    "mode": "process",
+    "worker_count": 3,
+    "workers_raw": "auto",
+    "max_workers": 3,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 3,
+    "reused_pages": 0,
+    "rebuilt_pages": 3,
+    "error_pages": 0,
+    "page_work_wall_seconds": 26.82,
+    "rebuilt_pages_per_minute": 6.7114,
+    "queued_rebuild_pages_per_minute": 6.7114,
+    "apparent_page_work_speedup": 1.4964,
+    "youtube_cache_prepare": {
+      "entries": 0,
+      "updated": false,
+      "elapsed_seconds": 0.0002
+    },
+    "process_worker_diagnostics": {
+      "completed_pages": 3,
+      "successful_pages": 3,
+      "failed_pages": 0,
+      "worker_summary": {
+        "32136": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 13.0527,
+          "max_worker_seconds": 13.0527,
+          "last_base_name": "Dyson_spheres_and_stellar_megastru_edd496"
+        },
+        "40824": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 13.6478,
+          "max_worker_seconds": 13.6478,
+          "last_base_name": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8"
+        },
+        "2540": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 13.444,
+          "max_worker_seconds": 13.444,
+          "last_base_name": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_engineering_0283e2"
+        }
+      },
+      "slowest_worker_pages": [
+        {
+          "base_name": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8",
+          "level": 2,
+          "success": true,
+          "worker_pid": 40824,
+          "worker_duration_seconds": 13.6478,
+          "total_seconds": 13.6446,
+          "worker_started_at_utc": "2026-12-20T22:33:47.244942Z",
+          "worker_finished_at_utc": "2026-12-20T22:34:00.889591Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_engineering_0283e2",
+          "level": 2,
+          "success": true,
+          "worker_pid": 2540,
+          "worker_duration_seconds": 13.444,
+          "total_seconds": 13.4408,
+          "worker_started_at_utc": "2026-12-20T22:33:51.855578Z",
+          "worker_finished_at_utc": "2026-12-20T22:34:05.296407Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Dyson_spheres_and_stellar_megastru_edd496",
+          "level": 1,
+          "success": true,
+          "worker_pid": 32136,
+          "worker_duration_seconds": 13.0527,
+          "total_seconds": 13.0477,
+          "worker_started_at_utc": "2026-12-20T22:33:42.977800Z",
+          "worker_finished_at_utc": "2026-12-20T22:33:56.025528Z",
+          "result_merge_seconds": 0.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "contract_version": "SLUG_PERMALINK_HISTORY_V1",
+  "lifecycle_contract_version": "SLUG_LIFECYCLE_CONTRACT_V1",
+  "pages": {
+    "Dyson_spheres_and_stellar_megastru_edd496": {
+      "permalink": "/dyson-spheres-and-stellar-megastructures/",
+      "title": "Could a Star Really Be Wrapped in Machinery?"
+    },
+    "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8": {
+      "permalink": "/searching-for-swarms/",
+      "title": "How Would We Spot a Dyson Swarm Around a Star?"
+    },
+    "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_engineering_0283e2": {
+      "permalink": "/building-a-swarm/",
+      "title": "Could Engineers Really Build a Dyson Swarm?"
+    },
+    "Dyson_spheres_and_stellar_megastru_edd496_index": {
+      "permalink": "/dyson-spheres-and-stellar-megastructures/contents/",
+      "title": "Dyson spheres and stellar megastructures: All Topics"
+    }
+  },
+  "records": []
+}

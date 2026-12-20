@@ -1,0 +1,1014 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 4,
+ "source_count": 31,
+ "pages": [
+  {
+   "url": "/dyson-spheres-and-stellar-megastructures/",
+   "title": "Could a Star Really Be Wrapped in Machinery?",
+   "description": "A Dyson sphere is, in its scientifically useful form, not a solid shell around a star but a swarm of collectors able to capture a substantial fraction...",
+   "word_count": 2018,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Dyson’s 1960 proposal was a swarm, not a shell"
+    },
+    {
+     "level": 2,
+     "text": "Heat, area and mass set the engineering budget"
+    },
+    {
+     "level": 2,
+     "text": "Why solid spheres and Ringworlds stay in fiction"
+    },
+    {
+     "level": 2,
+     "text": "What astronomers actually look for"
+    },
+    {
+     "level": 2,
+     "text": "Kardashev, probes and the limits of evidence"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 19,
+   "unique_sources": 11,
+   "modality_counts": {
+    "statement": 74,
+    "speculation": 8,
+    "reported_fact": 4,
+    "inference": 10
+   }
+  },
+  {
+   "url": "/searching-for-swarms/",
+   "title": "How Would We Spot a Dyson Swarm Around a Star?",
+   "description": "A Dyson swarm should betray itself as unexplained infrared heat, yet dust discs, debris and instrument quirks can mimic the same signal.",
+   "word_count": 1434,
+   "section_count": 6,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Why a Dyson swarm leaves an infrared fingerprint"
+    },
+    {
+     "level": 2,
+     "text": "How Project Hephaistos turns survey data into candidates"
+    },
+    {
+     "level": 2,
+     "text": "Why Tabby's Star remains a cautionary dimming case"
+    },
+    {
+     "level": 2,
+     "text": "What would make a detection convincing"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 19,
+   "unique_sources": 12,
+   "modality_counts": {
+    "statement": 53,
+    "inference": 6,
+    "reported_fact": 4,
+    "speculation": 4
+   }
+  },
+  {
+   "url": "/building-a-swarm/",
+   "title": "Could Engineers Really Build a Dyson Swarm?",
+   "description": "Capturing a star's light demands enormous radiators and planet-sized material budgets, which is why engineers favour swarms over solid shells.",
+   "word_count": 1975,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Waste heat sets the radiator budget"
+    },
+    {
+     "level": 2,
+     "text": "Structural stress rules out a solid shell"
+    },
+    {
+     "level": 2,
+     "text": "Mass, Mercury and self-replicating industry"
+    },
+    {
+     "level": 2,
+     "text": "Caveats that move the verdict by orders of magnitude"
+    },
+    {
+     "level": 2,
+     "text": "Which constraint would a real programme hit first"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 15,
+   "unique_sources": 8,
+   "modality_counts": {
+    "statement": 45,
+    "inference": 22,
+    "speculation": 4,
+    "reported_fact": 8
+   }
+  },
+  {
+   "url": "/dyson-spheres-and-stellar-megastructures/contents/",
+   "title": "Dyson spheres and stellar megastructures: All Topics",
+   "description": "Guide to sub-topic pages of Dyson spheres and stellar megastructures,",
+   "word_count": 41,
+   "section_count": 1,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Explore Topics in Dyson spheres and stellar megastructures"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 2
+   }
+  }
+ ],
+ "sources": [
+  {
+   "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "label": "“Dyson sphere”, Wikipedia, https://en.wikipedia.org/wiki/Dyson_sphere , accessed December 20, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 5
+  },
+  {
+   "href": "https://www.sciencefocus.com/space/dyson-spheres",
+   "label": "“Dyson spheres: How humans (and aliens) could capture a star’s energy”, BBC Science Focus Magazine, https://www.sciencefocus.com/space/dyson-spheres , accessed December 20, 2026",
+   "domain": "sciencefocus.com",
+   "cited_by": 4
+  },
+  {
+   "href": "https://phys.org/news/2026-12-dyson-sphere-candidates-unexplained-infrared.html",
+   "label": "“Of 10 Dyson sphere candidates, two still show unexplained infrared signals”, Phys.org, https://phys.org/news/2026-12-dyson-sphere-candidates-unexplained-infrared.html , accessed 10 December 2026",
+   "domain": "phys.org",
+   "cited_by": 3
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Kardashev_scale",
+   "label": "“Kardashev scale”, Wikipedia, https://en.wikipedia.org/wiki/Kardashev_scale , accessed December 20, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://arxiv.org/abs/2409.11447",
+   "label": "“Did WISE detect Dyson Spheres/Structures around Gaia-2MASS-selected stars?”, arXiv, http://arxiv.org/abs/2409.11447 , accessed 10 December 2026",
+   "domain": "arxiv.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://arxiv.org/abs/2607.25701",
+   "label": "“[2607.25701] Project Hephaistos -- III. Characterizing anomalous infrared sources identified as Dyson-sphere candidates”, arXiv, https://arxiv.org/abs/2607.25701 , accessed 10 December 2026",
+   "domain": "arxiv.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://astrobiology.com/2026/07/29/project-hephaistos-iii-characterizing-anomalous-infrared-sources-identified-as-dyson-sphere-candidates/",
+   "label": "“Project Hephaistos",
+   "domain": "astrobiology.com",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.sciencedirect.com/science/article/pii/S0957417426001466",
+   "label": "“Machine learning for the prioritization of Dyson sphere candidates”, ScienceDirect, https://www.sciencedirect.com/science/article/pii/S0957417426001466 , accessed 10 December 2026",
+   "domain": "sciencedirect.com",
+   "cited_by": 2
+  },
+  {
+   "href": "https://doi.org/10.3847/2041-8205/825/1/l5",
+   "label": "“OPTICAL SETI OBSERVATIONS OF THE ANOMALOUS STAR KIC 8462852”, The Astrophysical Journal Letters, https://doi.org/10.3847/2041-8205/825/1/l5 , accessed 10 December 2026",
+   "domain": "doi.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Space-based_solar_power",
+   "label": "Space-based solar power\", Wikipedia, https://en.wikipedia.org/wiki/Space-based_solar_power , accessed 10 December 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://iopscience.iop.org/article/10.1088/1402-4896/ac9e78",
+   "label": "Review and viability of a Dyson Swarm as a form of Dyson Sphere\", *Physica Scripta*, IOPscience, https://iopscience.iop.org/article/10.1088/1402-4896/ac9e78 , accessed 10 December 2026",
+   "domain": "iopscience.iop.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.researchgate.net/publication/365044731_Review_and_viability_of_a_Dyson_swarm_as_a_form_of_Dyson_sphere",
+   "label": "Review and viability of a Dyson swarm as a form of Dyson Sphere\", ResearchGate, https://www.researchgate.net/publication/365044731_Review_and_viability_of_a_Dyson_swarm_as_a_form_of_Dyson_sphere , accessed 10 December 2026",
+   "domain": "researchgate.net",
+   "cited_by": 2
+  },
+  {
+   "href": "https://zenodo.org/records/18027639",
+   "label": "Its Got a Nice Ring to it: Engineering Constraints on Ring-Based Dyson Swarms\", Zenodo, https://zenodo.org/records/18027639 , accessed 10 December 2026",
+   "domain": "zenodo.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://scihub101.com/what-if/what-if-we-built-a-dyson-sphere-around-the-sun",
+   "label": "What If We Built a Dyson Sphere? Real Engineering Limits\", SciHub101, https://scihub101.com/what-if/what-if-we-built-a-dyson-sphere-around-the-sun , accessed 10 December 2026",
+   "domain": "scihub101.com",
+   "cited_by": 2
+  },
+  {
+   "href": "https://omegacentauri.me/tools/dyson-swarm.html",
+   "label": "Dyson Swarm Material Comparator\", Omega Centauri Society, https://omegacentauri.me/tools/dyson-swarm.html , accessed 10 December 2026",
+   "domain": "omegacentauri.me",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.dyson-lab.com/simulations/v2/index.html",
+   "label": "Dyson Swarm Initiative — Simulator v2\", https://www.dyson-lab.com/simulations/v2/index.html , accessed 10 December 2026",
+   "domain": "dyson-lab.com",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.hilarispublisher.com/articles/104089/astroengineering-the-potential-of-dyson-spheres-and-other-megastructures-for-energy-harvesting",
+   "label": "“Astroengineering: The Potential of Dyson Spheres and Other Megastructures for Energy Harvesting”, Hilaris Publisher, https://www.hilarispublisher.com/articles/104089/astroengineering-the-potential-of-dyson-spheres-and-other-megastructures-for-energy-harvesting , accessed December 20, 2026",
+   "domain": "hilarispublisher.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://hejc.environment.harvard.edu/resource/jharrold2023hejc-dysonspheresandothermegastructurespdf",
+   "label": "“Dyson Spheres and other Megastructures”, Harvard HEJC, https://hejc.environment.harvard.edu/resource/jharrold2023hejc-dysonspheresandothermegastructurespdf , accessed December 20, 2026",
+   "domain": "hejc.environment.harvard.edu",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm",
+   "label": "“Dyson Spheres: The Physics and Engineering Challenges Behind Sci-Fi’s Favorite Megastructure”, Tech Times, https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm , accessed December 20, 2026",
+   "domain": "techtimes.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://spaceodysseyhub.com/articles/dyson-spheres-megastructures",
+   "label": "“Dyson Spheres and Megastructures: The Ultimate Engineering Challenge”, SpaceOdysseyHub, https://spaceodysseyhub.com/articles/dyson-spheres-megastructures , accessed December 20, 2026",
+   "domain": "spaceodysseyhub.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Megastructure",
+   "label": "“Megastructure”, Wikipedia, https://en.wikipedia.org/wiki/Megastructure , accessed December 20, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Stellar_engine",
+   "label": "“Stellar engine”, Wikipedia, https://en.wikipedia.org/wiki/Stellar_engine , accessed December 20, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://interestingengineering.com/space/how-realistic-are-dyson-spheres",
+   "label": "“Dyson spheres: New study assesses the likelihood of alien megastructures existing”, Interesting Engineering, https://interestingengineering.com/space/how-realistic-are-dyson-spheres , accessed December 20, 2026",
+   "domain": "interestingengineering.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.sciencedaily.com/releases/2026/07/260710003524.htm",
+   "label": "“The galaxy’s coldest ‘stars’ may actually be alien megastructures”, ScienceDaily, https://www.sciencedaily.com/releases/2026/07/260710003524.htm , accessed December 20, 2026",
+   "domain": "sciencedaily.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://orbitcodex.com/knowledge-base/dyson-sphere-detectability",
+   "label": "“Dyson Sphere Detection: Project Hephaistos”, Orbit Codex, https://orbitcodex.com/knowledge-base/dyson-sphere-detectability , accessed 10 December 2026",
+   "domain": "orbitcodex.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://academic.oup.com/mnras/article/531/1/695/7665761",
+   "label": "“Project Hephaistos",
+   "domain": "academic.oup.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Search_for_extraterrestrial_intelligence",
+   "label": "“Search for extraterrestrial intelligence”, Wikipedia, https://en.wikipedia.org/wiki/Search_for_extraterrestrial_intelligence , accessed 10 December 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://arxiv.org/html/2512.07924v1",
+   "label": "“Microlensing Signatures of Dyson Sphere-like Structures around Primordial Black Holes”, arXiv, https://arxiv.org/html/2512.07924v1 , accessed 10 December 2026",
+   "domain": "arxiv.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://doi.org/10.3847/1538-4357/ae29b6",
+   "label": "“Microlensing Signatures of Dyson Sphere–like Structures around Primordial Black Holes as Technosignatures of Extraterrestrial Advanced Civilizations”, The Astrophysical Journal, https://doi.org/10.3847/1538-4357/ae29b6 , accessed 10 December 2026",
+   "domain": "doi.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://astrobiology.com/2025/12/11/microlensing-signatures-of-dyson-sphere-like-structures-around-primordial-black-holes-as-technosignatures-of-extraterrestrial-advanced-civilizations/",
+   "label": "“Microlensing Signatures Of Dyson Sphere-like Structures Around Primordial Black Holes As Technosignatures Of Extraterrestrial Advanced Civilizations”, Astrobiology, https://astrobiology.com/2025/12/11/microlensing-signatures-of-dyson-sphere-like-structures-around-primordial-black-holes-as-technosignatures-of-extraterrestrial-advanced-civilizations/ , accessed 10 December 2026",
+   "domain": "astrobiology.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Entropy",
+   "label": "Entropy\", Wikipedia, https://en.wikipedia.org/wiki/Entropy , accessed 10 December 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 1
+  }
+ ],
+ "claims": [
+  {
+   "page": "/dyson-spheres-and-stellar-megastructures/",
+   "text": "Freeman Dyson’s 1960 thought experiment pointed out that any civilisation doing this would have to shed the energy it did not use, chiefly as infrared radiation, giving astronomers a way to look for it Source details in endnotes. Source details in endnotes..",
+   "modality": "speculation",
+   "markers": [
+    1,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere”, Wikipedia, https://en.wikipedia.org/wiki/Dyson_sphere , accessed December 20, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.sciencefocus.com/space/dyson-spheres",
+     "domain": "sciencefocus.com",
+     "label": "“Dyson spheres: How humans (and aliens) could capture a star’s energy”, BBC Science Focus Magazine, https://www.sciencefocus.com/space/dyson-spheres , accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-spheres-and-stellar-megastructures/",
+   "text": "He considered a technological civilisation whose demand for power kept growing and suggested that it might eventually intercept most of its star’s output using a cloud of orbiting collectors, built from dismantled planets Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere”, Wikipedia, https://en.wikipedia.org/wiki/Dyson_sphere , accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-spheres-and-stellar-megastructures/",
+   "text": "The word “sphere” stuck, and it now covers everything from a thin shell to a swarm of independent satellites, even though the swarm is the version that avoids the worst structural problems Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere”, Wikipedia, https://en.wikipedia.org/wiki/Dyson_sphere , accessed December 20, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.sciencefocus.com/space/dyson-spheres",
+     "domain": "sciencefocus.com",
+     "label": "“Dyson spheres: How humans (and aliens) could capture a star’s energy”, BBC Science Focus Magazine, https://www.sciencefocus.com/space/dyson-spheres , accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-spheres-and-stellar-megastructures/",
+   "text": "It ranks civilisations by the power they can command, from planetary-scale Type I (roughly 10^16 W) through stellar-scale Type II (roughly 10^26 W) to galactic Type III (roughly 10^36 W) Source details in endnotes..",
+   "modality": "inference",
+   "markers": [
+    11
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://en.wikipedia.org/wiki/Kardashev_scale",
+     "domain": "en.wikipedia.org",
+     "label": "“Kardashev scale”, Wikipedia, https://en.wikipedia.org/wiki/Kardashev_scale , accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-spheres-and-stellar-megastructures/",
+   "text": "Reviews of astroengineering treat Dyson structures as one option among several for harvesting stellar energy, alongside related megastructures with different geometries and purposes Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://www.hilarispublisher.com/articles/104089/astroengineering-the-potential-of-dyson-spheres-and-other-megastructures-for-energy-harvesting",
+     "domain": "hilarispublisher.com",
+     "label": "“Astroengineering: The Potential of Dyson Spheres and Other Megastructures for Energy Harvesting”, Hilaris Publisher, https://www.hilarispublisher.com/articles/104089/astroengineering-the-potential-of-dyson-spheres-and-other-megastructures-for-energy-harvesting , accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://hejc.environment.harvard.edu/resource/jharrold2023hejc-dysonspheresandothermegastructurespdf",
+     "domain": "hejc.environment.harvard.edu",
+     "label": "“Dyson Spheres and other Megastructures”, Harvard HEJC, https://hejc.environment.harvard.edu/resource/jharrold2023hejc-dysonspheresandothermegastructurespdf , accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-spheres-and-stellar-megastructures/",
+   "text": "That is why infrared excess is the central prediction of the Dyson-sphere idea rather than a convenient afterthought Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere”, Wikipedia, https://en.wikipedia.org/wiki/Dyson_sphere , accessed December 20, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.sciencefocus.com/space/dyson-spheres",
+     "domain": "sciencefocus.com",
+     "label": "“Dyson spheres: How humans (and aliens) could capture a star’s energy”, BBC Science Focus Magazine, https://www.sciencefocus.com/space/dyson-spheres , accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-spheres-and-stellar-megastructures/",
+   "text": "Popular engineering treatments reasonably present these as the hard problems Source details in endnotes. Source details in endnotes.; the arithmetic mainly shows that “there is not enough energy” is not the strongest objection.",
+   "modality": "statement",
+   "markers": [
+    5,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm",
+     "domain": "techtimes.com",
+     "label": "“Dyson Spheres: The Physics and Engineering Challenges Behind Sci-Fi’s Favorite Megastructure”, Tech Times, https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm , accessed December 20, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://spaceodysseyhub.com/articles/dyson-spheres-megastructures",
+     "domain": "spaceodysseyhub.com",
+     "label": "“Dyson Spheres and Megastructures: The Ultimate Engineering Challenge”, SpaceOdysseyHub, https://spaceodysseyhub.com/articles/dyson-spheres-megastructures , accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-spheres-and-stellar-megastructures/",
+   "text": "It still needs a fictional material of extraordinary tensile strength to hold itself together Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://en.wikipedia.org/wiki/Megastructure",
+     "domain": "en.wikipedia.org",
+     "label": "“Megastructure”, Wikipedia, https://en.wikipedia.org/wiki/Megastructure , accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-spheres-and-stellar-megastructures/",
+   "text": "Such schemes are physically conceivable but staggeringly slow, with accelerations that matter only over geological intervals Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://en.wikipedia.org/wiki/Stellar_engine",
+     "domain": "en.wikipedia.org",
+     "label": "“Stellar engine”, Wikipedia, https://en.wikipedia.org/wiki/Stellar_engine , accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-spheres-and-stellar-megastructures/",
+   "text": "Natural explanations involving clumps of dust or debris have been developed, and no artificial cause has been established Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere”, Wikipedia, https://en.wikipedia.org/wiki/Dyson_sphere , accessed December 20, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.sciencefocus.com/space/dyson-spheres",
+     "domain": "sciencefocus.com",
+     "label": "“Dyson spheres: How humans (and aliens) could capture a star’s energy”, BBC Science Focus Magazine, https://www.sciencefocus.com/space/dyson-spheres , accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-spheres-and-stellar-megastructures/",
+   "text": "Recent searches have produced small candidate lists from wide-field infrared and optical data, and reports on the galaxy’s coldest “stars” as possible megastructures have kept the possibility in the news Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    4,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://interestingengineering.com/space/how-realistic-are-dyson-spheres",
+     "domain": "interestingengineering.com",
+     "label": "“Dyson spheres: New study assesses the likelihood of alien megastructures existing”, Interesting Engineering, https://interestingengineering.com/space/how-realistic-are-dyson-spheres , accessed December 20, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.sciencedaily.com/releases/2026/07/260710003524.htm",
+     "domain": "sciencedaily.com",
+     "label": "“The galaxy’s coldest ‘stars’ may actually be alien megastructures”, ScienceDaily, https://www.sciencedaily.com/releases/2026/07/260710003524.htm , accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-spheres-and-stellar-megastructures/",
+   "text": "Modern human civilisation uses energy at the level of roughly 10^13 W, several orders of magnitude below a Type I civilisation and vastly below a Type II one Source details in endnotes..",
+   "modality": "inference",
+   "markers": [
+    11
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://en.wikipedia.org/wiki/Kardashev_scale",
+     "domain": "en.wikipedia.org",
+     "label": "“Kardashev scale”, Wikipedia, https://en.wikipedia.org/wiki/Kardashev_scale , accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/searching-for-swarms/",
+   "text": "The current literature contains candidate lists but no confirmed artificial structure; one report describes ten Dyson-sphere candidates, of which two still show unexplained infrared signals Source details in endnotes..",
+   "modality": "reported_fact",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://phys.org/news/2026-12-dyson-sphere-candidates-unexplained-infrared.html",
+     "domain": "phys.org",
+     "label": "“Of 10 Dyson sphere candidates, two still show unexplained infrared signals”, Phys.org, https://phys.org/news/2026-12-dyson-sphere-candidates-unexplained-infrared.html , accessed 10 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/searching-for-swarms/",
+   "text": "Project Hephaistos and similar searches use this logic to identify anomalous infrared sources Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://orbitcodex.com/knowledge-base/dyson-sphere-detectability",
+     "domain": "orbitcodex.com",
+     "label": "“Dyson Sphere Detection: Project Hephaistos”, Orbit Codex, https://orbitcodex.com/knowledge-base/dyson-sphere-detectability , accessed 10 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/searching-for-swarms/",
+   "text": "A study explicitly asked whether WISE had detected Dyson structures around Gaia-2MASS-selected stars, which shows both the appeal and the difficulty of the method: the combination covers a huge number of stars, but WISE’s resolution and sensitivity limit how cleanly a candidate can be separated from surrounding emission Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://arxiv.org/abs/2409.11447",
+     "domain": "arxiv.org",
+     "label": "“Did WISE detect Dyson Spheres/Structures around Gaia-2MASS-selected stars?”, arXiv, http://arxiv.org/abs/2409.11447 , accessed 10 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/searching-for-swarms/",
+   "text": "Project Hephaistos has published Dyson-sphere candidates from such survey data Source details in endnotes., and a later phase characterises anomalous infrared sources that were identified as candidates Source details in endnotes. Source details in endnotes..",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/abs/2607.25701",
+     "domain": "arxiv.org",
+     "label": "“[2607.25701] Project Hephaistos -- III. Characterizing anomalous infrared sources identified as Dyson-sphere candidates”, arXiv, https://arxiv.org/abs/2607.25701 , accessed 10 December 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://academic.oup.com/mnras/article/531/1/695/7665761",
+     "domain": "academic.oup.com",
+     "label": "“Project Hephaistos"
+    },
+    {
+     "marker": 4,
+     "href": "https://astrobiology.com/2026/07/29/project-hephaistos-iii-characterizing-anomalous-infrared-sources-identified-as-dyson-sphere-candidates/",
+     "domain": "astrobiology.com",
+     "label": "“Project Hephaistos"
+    }
+   ]
+  },
+  {
+   "page": "/searching-for-swarms/",
+   "text": "Machine-learning methods are also being used to prioritise candidates for follow-up Source details in endnotes., but prioritisation is not confirmation.",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://www.sciencedirect.com/science/article/pii/S0957417426001466",
+     "domain": "sciencedirect.com",
+     "label": "“Machine learning for the prioritization of Dyson sphere candidates”, ScienceDirect, https://www.sciencedirect.com/science/article/pii/S0957417426001466 , accessed 10 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/searching-for-swarms/",
+   "text": "The Phys.org report’s figure of ten candidates, with two still showing unexplained infrared signals, captures the state of play: small numbers, real ambiguity, no confirmed technosignature Source details in endnotes..",
+   "modality": "reported_fact",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://phys.org/news/2026-12-dyson-sphere-candidates-unexplained-infrared.html",
+     "domain": "phys.org",
+     "label": "“Of 10 Dyson sphere candidates, two still show unexplained infrared signals”, Phys.org, https://phys.org/news/2026-12-dyson-sphere-candidates-unexplained-infrared.html , accessed 10 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/searching-for-swarms/",
+   "text": "The WISE-based question is a useful corrective to overreading survey detections: the data can flag an anomaly without resolving what produced it Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://arxiv.org/abs/2409.11447",
+     "domain": "arxiv.org",
+     "label": "“Did WISE detect Dyson Spheres/Structures around Gaia-2MASS-selected stars?”, arXiv, http://arxiv.org/abs/2409.11447 , accessed 10 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/searching-for-swarms/",
+   "text": "Its light curve showed dips that did not fit a simple planetary transit, and it was targeted by optical SETI observations Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://doi.org/10.3847/2041-8205/825/1/l5",
+     "domain": "doi.org",
+     "label": "“OPTICAL SETI OBSERVATIONS OF THE ANOMALOUS STAR KIC 8462852”, The Astrophysical Journal Letters, https://doi.org/10.3847/2041-8205/825/1/l5 , accessed 10 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/searching-for-swarms/",
+   "text": "Optical SETI looks for short, bright laser-like pulses rather than the broad infrared waste heat expected from a swarm Source details in endnotes., so a null optical result does not by itself rule out every megastructure idea.",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://en.wikipedia.org/wiki/Search_for_extraterrestrial_intelligence",
+     "domain": "en.wikipedia.org",
+     "label": "“Search for extraterrestrial intelligence”, Wikipedia, https://en.wikipedia.org/wiki/Search_for_extraterrestrial_intelligence , accessed 10 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/searching-for-swarms/",
+   "text": "KIC 8462852 is therefore less a “Dyson sphere candidate” than a case study in how an anomalous light curve should be handled: public interest first, astrophysical scrutiny second, and no artificial conclusion until the natural explanations fail Source details in endnotes..",
+   "modality": "inference",
+   "markers": [
+    10
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://doi.org/10.3847/2041-8205/825/1/l5",
+     "domain": "doi.org",
+     "label": "“OPTICAL SETI OBSERVATIONS OF THE ANOMALOUS STAR KIC 8462852”, The Astrophysical Journal Letters, https://doi.org/10.3847/2041-8205/825/1/l5 , accessed 10 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/searching-for-swarms/",
+   "text": "The Project Hephaistos work is explicitly about characterising anomalous sources rather than declaring them artificial Source details in endnotes. Source details in endnotes., and the machine-learning prioritisation effort is a way to decide which candidates deserve that expensive follow-up Source details in endnotes..",
+   "modality": "inference",
+   "markers": [
+    1,
+    4,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/abs/2607.25701",
+     "domain": "arxiv.org",
+     "label": "“[2607.25701] Project Hephaistos -- III. Characterizing anomalous infrared sources identified as Dyson-sphere candidates”, arXiv, https://arxiv.org/abs/2607.25701 , accessed 10 December 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://astrobiology.com/2026/07/29/project-hephaistos-iii-characterizing-anomalous-infrared-sources-identified-as-dyson-sphere-candidates/",
+     "domain": "astrobiology.com",
+     "label": "“Project Hephaistos"
+    },
+    {
+     "marker": 7,
+     "href": "https://www.sciencedirect.com/science/article/pii/S0957417426001466",
+     "domain": "sciencedirect.com",
+     "label": "“Machine learning for the prioritization of Dyson sphere candidates”, ScienceDirect, https://www.sciencedirect.com/science/article/pii/S0957417426001466 , accessed 10 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/searching-for-swarms/",
+   "text": "A separate theoretical line considers microlensing by Dyson-sphere-like structures around primordial black holes as a possible technosignature Source details in endnotes. Source details in endnotes., with a summary of the idea also available Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    6,
+    8,
+    12
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://arxiv.org/html/2512.07924v1",
+     "domain": "arxiv.org",
+     "label": "“Microlensing Signatures of Dyson Sphere-like Structures around Primordial Black Holes”, arXiv, https://arxiv.org/html/2512.07924v1 , accessed 10 December 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://astrobiology.com/2025/12/11/microlensing-signatures-of-dyson-sphere-like-structures-around-primordial-black-holes-as-technosignatures-of-extraterrestrial-advanced-civilizations/",
+     "domain": "astrobiology.com",
+     "label": "“Microlensing Signatures Of Dyson Sphere-like Structures Around Primordial Black Holes As Technosignatures Of Extraterrestrial Advanced Civilizations”, Astrobiology, https://astrobiology.com/2025/12/11/microlensing-signatures-of-dyson-sphere-like-structures-around-primordial-black-holes-as-technosignatures-of-extraterrestrial-advanced-civilizations/ , accessed 10 December 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://doi.org/10.3847/1538-4357/ae29b6",
+     "domain": "doi.org",
+     "label": "“Microlensing Signatures of Dyson Sphere–like Structures around Primordial Black Holes as Technosignatures of Extraterrestrial Advanced Civilizations”, The Astrophysical Journal, https://doi.org/10.3847/1538-4357/ae29b6 , accessed 10 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/searching-for-swarms/",
+   "text": "Until one does, the honest summary is that Dyson swarms are physically motivated and observationally searchable, but no confirmed example has been found; the ten-candidate report and the continued ambiguity around two unexplained signals show both the promise and the limits of the current evidence Source details in endnotes..",
+   "modality": "reported_fact",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://phys.org/news/2026-12-dyson-sphere-candidates-unexplained-infrared.html",
+     "domain": "phys.org",
+     "label": "“Of 10 Dyson sphere candidates, two still show unexplained infrared signals”, Phys.org, https://phys.org/news/2026-12-dyson-sphere-candidates-unexplained-infrared.html , accessed 10 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/building-a-swarm/",
+   "text": "Collecting all of the Sun's light at Earth's distance requires a surface of about 2.8 × 10^23 m², because space-based interceptors face an irradiance of about 1,361 W/m² Source details in endnotes..",
+   "modality": "inference",
+   "markers": [
+    5
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://en.wikipedia.org/wiki/Space-based_solar_power",
+     "domain": "en.wikipedia.org",
+     "label": "Space-based solar power\", Wikipedia, https://en.wikipedia.org/wiki/Space-based_solar_power , accessed 10 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/building-a-swarm/",
+   "text": "A peer-reviewed review in *Physica Scripta* treated the swarm as the viable form of the concept Source details in endnotes. Source details in endnotes., and more recent work has begun narrowing the engineering constraints for ring-based variants Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://iopscience.iop.org/article/10.1088/1402-4896/ac9e78",
+     "domain": "iopscience.iop.org",
+     "label": "Review and viability of a Dyson Swarm as a form of Dyson Sphere\", *Physica Scripta*, IOPscience, https://iopscience.iop.org/article/10.1088/1402-4896/ac9e78 , accessed 10 December 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://www.researchgate.net/publication/365044731_Review_and_viability_of_a_Dyson_swarm_as_a_form_of_Dyson_sphere",
+     "domain": "researchgate.net",
+     "label": "Review and viability of a Dyson swarm as a form of Dyson Sphere\", ResearchGate, https://www.researchgate.net/publication/365044731_Review_and_viability_of_a_Dyson_swarm_as_a_form_of_Dyson_sphere , accessed 10 December 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://zenodo.org/records/18027639",
+     "domain": "zenodo.org",
+     "label": "Its Got a Nice Ring to it: Engineering Constraints on Ring-Based Dyson Swarms\", Zenodo, https://zenodo.org/records/18027639 , accessed 10 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/building-a-swarm/",
+   "text": "Any energy a swarm intercepts and uses for computation, manufacturing or propulsion is eventually degraded into low-temperature heat, which has to be radiated away into empty space; the second law of thermodynamics gives the direction of travel Source details in endnotes..",
+   "modality": "reported_fact",
+   "markers": [
+    6
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://en.wikipedia.org/wiki/Entropy",
+     "domain": "en.wikipedia.org",
+     "label": "Entropy\", Wikipedia, https://en.wikipedia.org/wiki/Entropy , accessed 10 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/building-a-swarm/",
+   "text": "A beam carrying useful energy away does not remove the waste heat generated in converting it, so a beamed-power architecture still needs radiators, plus transmit hardware and momentum management, the same issues that space-based solar power proposals have to solve on a vastly smaller scale Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://en.wikipedia.org/wiki/Space-based_solar_power",
+     "domain": "en.wikipedia.org",
+     "label": "Space-based solar power\", Wikipedia, https://en.wikipedia.org/wiki/Space-based_solar_power , accessed 10 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/building-a-swarm/",
+   "text": "Popular engineering breakdowns of the Dyson problem tend to arrive at the same conclusion: heat, not supply, is the first wall Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://scihub101.com/what-if/what-if-we-built-a-dyson-sphere-around-the-sun",
+     "domain": "scihub101.com",
+     "label": "What If We Built a Dyson Sphere? Real Engineering Limits\", SciHub101, https://scihub101.com/what-if/what-if-we-built-a-dyson-sphere-around-the-sun , accessed 10 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/building-a-swarm/",
+   "text": "Public calculators that compare material options assemble the same arithmetic, though none of them is peer-reviewed Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://omegacentauri.me/tools/dyson-swarm.html",
+     "domain": "omegacentauri.me",
+     "label": "Dyson Swarm Material Comparator\", Omega Centauri Society, https://omegacentauri.me/tools/dyson-swarm.html , accessed 10 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/building-a-swarm/",
+   "text": "A web-based systems model of the swarm concept makes the same point in more detail, coupling off-world supply chains and autonomous factories — but it is an unverified simulation, not an engineering study Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://www.dyson-lab.com/simulations/v2/index.html",
+     "domain": "dyson-lab.com",
+     "label": "Dyson Swarm Initiative — Simulator v2\", https://www.dyson-lab.com/simulations/v2/index.html , accessed 10 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/building-a-swarm/",
+   "text": "The published viability assessments are the most reliable anchors Source details in endnotes. Source details in endnotes. Source details in endnotes.; popular treatments and web tools illustrate the arguments but add no measurements Source details in endnotes. Source details in endnotes. Source details in endnotes..",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://iopscience.iop.org/article/10.1088/1402-4896/ac9e78",
+     "domain": "iopscience.iop.org",
+     "label": "Review and viability of a Dyson Swarm as a form of Dyson Sphere\", *Physica Scripta*, IOPscience, https://iopscience.iop.org/article/10.1088/1402-4896/ac9e78 , accessed 10 December 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://www.researchgate.net/publication/365044731_Review_and_viability_of_a_Dyson_swarm_as_a_form_of_Dyson_sphere",
+     "domain": "researchgate.net",
+     "label": "Review and viability of a Dyson swarm as a form of Dyson Sphere\", ResearchGate, https://www.researchgate.net/publication/365044731_Review_and_viability_of_a_Dyson_swarm_as_a_form_of_Dyson_sphere , accessed 10 December 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://zenodo.org/records/18027639",
+     "domain": "zenodo.org",
+     "label": "Its Got a Nice Ring to it: Engineering Constraints on Ring-Based Dyson Swarms\", Zenodo, https://zenodo.org/records/18027639 , accessed 10 December 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://scihub101.com/what-if/what-if-we-built-a-dyson-sphere-around-the-sun",
+     "domain": "scihub101.com",
+     "label": "What If We Built a Dyson Sphere? Real Engineering Limits\", SciHub101, https://scihub101.com/what-if/what-if-we-built-a-dyson-sphere-around-the-sun , accessed 10 December 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://omegacentauri.me/tools/dyson-swarm.html",
+     "domain": "omegacentauri.me",
+     "label": "Dyson Swarm Material Comparator\", Omega Centauri Society, https://omegacentauri.me/tools/dyson-swarm.html , accessed 10 December 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.dyson-lab.com/simulations/v2/index.html",
+     "domain": "dyson-lab.com",
+     "label": "Dyson Swarm Initiative — Simulator v2\", https://www.dyson-lab.com/simulations/v2/index.html , accessed 10 December 2026"
+    }
+   ]
+  }
+ ]
+}

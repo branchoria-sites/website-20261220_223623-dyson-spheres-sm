@@ -1,0 +1,289 @@
+{
+ "nodes": [
+  {
+   "id": "/dyson-spheres-and-stellar-megastructures/",
+   "label": "Could a Star Really Be Wrapped in Machinery?",
+   "kind": "page",
+   "words": 2018
+  },
+  {
+   "id": "/searching-for-swarms/",
+   "label": "How Would We Spot a Dyson Swarm Around a Star?",
+   "kind": "page",
+   "words": 1434
+  },
+  {
+   "id": "/building-a-swarm/",
+   "label": "Could Engineers Really Build a Dyson Swarm?",
+   "kind": "page",
+   "words": 1975
+  }
+ ],
+ "edges": [
+  {
+   "source": "/dyson-spheres-and-stellar-megastructures/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-spheres-and-stellar-megastructures/",
+   "target": "https://www.sciencefocus.com/space/dyson-spheres",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-spheres-and-stellar-megastructures/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-spheres-and-stellar-megastructures/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-spheres-and-stellar-megastructures/",
+   "target": "https://www.sciencefocus.com/space/dyson-spheres",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-spheres-and-stellar-megastructures/",
+   "target": "https://en.wikipedia.org/wiki/Kardashev_scale",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-spheres-and-stellar-megastructures/",
+   "target": "https://www.hilarispublisher.com/articles/104089/astroengineering-the-potential-of-dyson-spheres-and-other-megastructures-for-energy-harvesting",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-spheres-and-stellar-megastructures/",
+   "target": "https://hejc.environment.harvard.edu/resource/jharrold2023hejc-dysonspheresandothermegastructurespdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-spheres-and-stellar-megastructures/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-spheres-and-stellar-megastructures/",
+   "target": "https://www.sciencefocus.com/space/dyson-spheres",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-spheres-and-stellar-megastructures/",
+   "target": "https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-spheres-and-stellar-megastructures/",
+   "target": "https://spaceodysseyhub.com/articles/dyson-spheres-megastructures",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-spheres-and-stellar-megastructures/",
+   "target": "https://en.wikipedia.org/wiki/Megastructure",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-spheres-and-stellar-megastructures/",
+   "target": "https://en.wikipedia.org/wiki/Stellar_engine",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-spheres-and-stellar-megastructures/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-spheres-and-stellar-megastructures/",
+   "target": "https://www.sciencefocus.com/space/dyson-spheres",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-spheres-and-stellar-megastructures/",
+   "target": "https://interestingengineering.com/space/how-realistic-are-dyson-spheres",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-spheres-and-stellar-megastructures/",
+   "target": "https://www.sciencedaily.com/releases/2026/07/260710003524.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-spheres-and-stellar-megastructures/",
+   "target": "https://en.wikipedia.org/wiki/Kardashev_scale",
+   "kind": "cites"
+  },
+  {
+   "source": "/searching-for-swarms/",
+   "target": "https://phys.org/news/2026-12-dyson-sphere-candidates-unexplained-infrared.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/searching-for-swarms/",
+   "target": "https://orbitcodex.com/knowledge-base/dyson-sphere-detectability",
+   "kind": "cites"
+  },
+  {
+   "source": "/searching-for-swarms/",
+   "target": "https://arxiv.org/abs/2409.11447",
+   "kind": "cites"
+  },
+  {
+   "source": "/searching-for-swarms/",
+   "target": "https://academic.oup.com/mnras/article/531/1/695/7665761",
+   "kind": "cites"
+  },
+  {
+   "source": "/searching-for-swarms/",
+   "target": "https://arxiv.org/abs/2607.25701",
+   "kind": "cites"
+  },
+  {
+   "source": "/searching-for-swarms/",
+   "target": "https://astrobiology.com/2026/07/29/project-hephaistos-iii-characterizing-anomalous-infrared-sources-identified-as-dyson-sphere-candidates/",
+   "kind": "cites"
+  },
+  {
+   "source": "/searching-for-swarms/",
+   "target": "https://www.sciencedirect.com/science/article/pii/S0957417426001466",
+   "kind": "cites"
+  },
+  {
+   "source": "/searching-for-swarms/",
+   "target": "https://phys.org/news/2026-12-dyson-sphere-candidates-unexplained-infrared.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/searching-for-swarms/",
+   "target": "https://arxiv.org/abs/2409.11447",
+   "kind": "cites"
+  },
+  {
+   "source": "/searching-for-swarms/",
+   "target": "https://doi.org/10.3847/2041-8205/825/1/l5",
+   "kind": "cites"
+  },
+  {
+   "source": "/searching-for-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Search_for_extraterrestrial_intelligence",
+   "kind": "cites"
+  },
+  {
+   "source": "/searching-for-swarms/",
+   "target": "https://doi.org/10.3847/2041-8205/825/1/l5",
+   "kind": "cites"
+  },
+  {
+   "source": "/searching-for-swarms/",
+   "target": "https://arxiv.org/abs/2607.25701",
+   "kind": "cites"
+  },
+  {
+   "source": "/searching-for-swarms/",
+   "target": "https://astrobiology.com/2026/07/29/project-hephaistos-iii-characterizing-anomalous-infrared-sources-identified-as-dyson-sphere-candidates/",
+   "kind": "cites"
+  },
+  {
+   "source": "/searching-for-swarms/",
+   "target": "https://www.sciencedirect.com/science/article/pii/S0957417426001466",
+   "kind": "cites"
+  },
+  {
+   "source": "/searching-for-swarms/",
+   "target": "https://arxiv.org/html/2512.07924v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/searching-for-swarms/",
+   "target": "https://doi.org/10.3847/1538-4357/ae29b6",
+   "kind": "cites"
+  },
+  {
+   "source": "/searching-for-swarms/",
+   "target": "https://astrobiology.com/2025/12/11/microlensing-signatures-of-dyson-sphere-like-structures-around-primordial-black-holes-as-technosignatures-of-extraterrestrial-advanced-civilizations/",
+   "kind": "cites"
+  },
+  {
+   "source": "/searching-for-swarms/",
+   "target": "https://phys.org/news/2026-12-dyson-sphere-candidates-unexplained-infrared.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/building-a-swarm/",
+   "target": "https://en.wikipedia.org/wiki/Space-based_solar_power",
+   "kind": "cites"
+  },
+  {
+   "source": "/building-a-swarm/",
+   "target": "https://iopscience.iop.org/article/10.1088/1402-4896/ac9e78",
+   "kind": "cites"
+  },
+  {
+   "source": "/building-a-swarm/",
+   "target": "https://www.researchgate.net/publication/365044731_Review_and_viability_of_a_Dyson_swarm_as_a_form_of_Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/building-a-swarm/",
+   "target": "https://zenodo.org/records/18027639",
+   "kind": "cites"
+  },
+  {
+   "source": "/building-a-swarm/",
+   "target": "https://en.wikipedia.org/wiki/Entropy",
+   "kind": "cites"
+  },
+  {
+   "source": "/building-a-swarm/",
+   "target": "https://en.wikipedia.org/wiki/Space-based_solar_power",
+   "kind": "cites"
+  },
+  {
+   "source": "/building-a-swarm/",
+   "target": "https://scihub101.com/what-if/what-if-we-built-a-dyson-sphere-around-the-sun",
+   "kind": "cites"
+  },
+  {
+   "source": "/building-a-swarm/",
+   "target": "https://omegacentauri.me/tools/dyson-swarm.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/building-a-swarm/",
+   "target": "https://www.dyson-lab.com/simulations/v2/index.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/building-a-swarm/",
+   "target": "https://iopscience.iop.org/article/10.1088/1402-4896/ac9e78",
+   "kind": "cites"
+  },
+  {
+   "source": "/building-a-swarm/",
+   "target": "https://www.researchgate.net/publication/365044731_Review_and_viability_of_a_Dyson_swarm_as_a_form_of_Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/building-a-swarm/",
+   "target": "https://zenodo.org/records/18027639",
+   "kind": "cites"
+  },
+  {
+   "source": "/building-a-swarm/",
+   "target": "https://scihub101.com/what-if/what-if-we-built-a-dyson-sphere-around-the-sun",
+   "kind": "cites"
+  },
+  {
+   "source": "/building-a-swarm/",
+   "target": "https://omegacentauri.me/tools/dyson-swarm.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/building-a-swarm/",
+   "target": "https://www.dyson-lab.com/simulations/v2/index.html",
+   "kind": "cites"
+  }
+ ]
+}

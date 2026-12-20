@@ -1,0 +1,287 @@
+{
+  "site_id": "l5-20261220-s3-dyson-spheres",
+  "status": "measured",
+  "pages_read": 4,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "Dyson_spheres_and_stellar_megastru_edd496.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Could a Star Really Be Wrapped in Machinery?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 991,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1136,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2058,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Dyson’s 1960 proposal was a swarm, not a shell",
+            "position": 4306,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Heat, area and mass set the engineering budget",
+            "position": 11538,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why solid spheres and Ringworlds stay in fiction",
+            "position": 17428,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What astronomers actually look for",
+            "position": 21612,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Kardashev, probes and the limits of evidence",
+            "position": 26746,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 30573,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Dyson Sphere, Sci-Fi, Cosmic Energy Framed Wall Art Poster Canvas Print Picture",
+            "position": 36052,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 39576,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 12,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_detection_836fa8.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How Would We Spot a Dyson Swarm Around a Star?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 559,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 704,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2125,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why a Dyson swarm leaves an infrared fingerprint",
+            "position": 3903,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How Project Hephaistos turns survey data into candidates",
+            "position": 6997,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why Tabby's Star remains a cautionary dimming case",
+            "position": 14526,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What would make a detection convincing",
+            "position": 18391,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 27035,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 9,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Dyson_spheres_and_stellar_megastru_edd496_dyson_swarm_engineering_0283e2.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Could Engineers Really Build a Dyson Swarm?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1022,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1167,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2138,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Waste heat sets the radiator budget",
+            "position": 7533,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Structural stress rules out a solid shell",
+            "position": 12617,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Mass, Mercury and self-replicating industry",
+            "position": 14652,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Caveats that move the verdict by orders of magnitude",
+            "position": 18896,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Which constraint would a real programme hit first",
+            "position": 25484,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 27174,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 10,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Dyson_spheres_and_stellar_megastru_edd496_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Dyson spheres and stellar megastructures: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Dyson spheres and stellar megastructures",
+            "position": 62,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

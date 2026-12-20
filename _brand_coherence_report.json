@@ -1,0 +1,18 @@
+{
+ "brand_config_error": "",
+ "brand_name": "Dyson Engineering",
+ "brand_tokens_searched": [
+  "dyson",
+  "engineering"
+ ],
+ "full_phrase_match_count": 1,
+ "generated_at": "2026-12-20T22:34:20",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...astructures/' | relative_url }}\" title=\"dyson engineering\" aria-label=\"open page: dyson engineeri...\"",
+ "page_sources_scanned": 5,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 4,
+ "verdict": "coherent",
+ "warning": false
+}
